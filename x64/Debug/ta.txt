@@ -1,0 +1,9 @@
+Mozliwe przelaczniki do uzycia
+--en	(encrypts | ten przelacznik odpowiada za szyfrowanie naszej wiadomosci)
+--de	(dencrypts | ten przelacznik odpowiada za deszyfrowanie naszej wiadomosci)
+--br	(braking | ten przelacznik odpowiada za lamanie wiadomosci zaszyfrowanej vigenerem)
+-i	(input message | po tym przelaczniku podajemy plik z wiadomoscia)
+-o	(output | po tym przelaczniku podajemy plik gdzie ma byc zapisany wynik)
+-k	(input key | po tym przelaczniku podajemy plik z kluczem)
+aby urzyc przelacznika --en lub --de musimy zaimplementowac tez przelacznik -i, -o oraz -k 
+aby urzyc przelacznika --en lub --de musimy zaimplementowac tez przelacznik -i oraz -o
